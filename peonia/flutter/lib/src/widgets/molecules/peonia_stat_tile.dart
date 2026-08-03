@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_spacing.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_spacing.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// Vertical stat tile: icon on top, value, then label.
 ///

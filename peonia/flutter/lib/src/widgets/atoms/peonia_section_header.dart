@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_spacing.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_spacing.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// Card/section header row: icon + title + optional trailing widget.
 ///

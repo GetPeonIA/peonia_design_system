@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:system_design_peonia/src/generated/tokens/peonia_gradients.dart';
+import 'package:system_design_peonia/src/tokens/peonia_gradients.dart';
 
 void main() {
   group('PeoniaGradients', () {

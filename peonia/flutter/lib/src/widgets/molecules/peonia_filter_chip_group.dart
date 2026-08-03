@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_spacing.dart';
+import '../../tokens/peonia_spacing.dart';
 import '../atoms/peonia_chip.dart';
 
 /// A selectable item for [PeoniaFilterChipGroup].

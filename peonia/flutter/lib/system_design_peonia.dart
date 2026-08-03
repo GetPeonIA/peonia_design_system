@@ -8,13 +8,13 @@
 library;
 
 // ===== Tokens =====
-export 'src/generated/tokens/peonia_colors.dart';
-export 'src/generated/tokens/peonia_gradients.dart';
-export 'src/generated/tokens/peonia_motion.dart';
-export 'src/generated/tokens/peonia_radius.dart';
-export 'src/generated/tokens/peonia_shadows.dart';
-export 'src/generated/tokens/peonia_spacing.dart';
-export 'src/generated/tokens/peonia_typography.dart';
+export 'src/tokens/peonia_colors.dart';
+export 'src/tokens/peonia_gradients.dart';
+export 'src/tokens/peonia_motion.dart';
+export 'src/tokens/peonia_radius.dart';
+export 'src/tokens/peonia_shadows.dart';
+export 'src/tokens/peonia_spacing.dart';
+export 'src/tokens/peonia_typography.dart';
 
 // ===== Icons =====
 export 'src/icons/peonia_icon_set.dart';

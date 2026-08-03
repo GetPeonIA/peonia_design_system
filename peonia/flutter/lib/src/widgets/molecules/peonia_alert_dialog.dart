@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_radius.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_radius.dart';
+import '../../tokens/peonia_typography.dart';
 import '../atoms/peonia_badge.dart';
 import '../atoms/peonia_button.dart';
 

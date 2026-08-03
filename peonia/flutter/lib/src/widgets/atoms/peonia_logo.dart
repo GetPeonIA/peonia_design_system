@@ -2,8 +2,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_colors.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_colors.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// How the [PeoniaLogo] renders: bare bloom mark, or mark + "peonIA" wordmark.
 enum PeoniaLogoVariant { mark, horizontal }

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_radius.dart';
+import '../../tokens/peonia_radius.dart';
 
 /// Skeleton loading placeholder that animates a shimmer sweep across a
 /// rectangular surface.

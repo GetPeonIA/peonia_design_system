@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import '../../generated/tokens/peonia_radius.dart';
+import '../../tokens/peonia_radius.dart';
 
 /// Standard text input for the Peonia design system.
 class PeoniaTextField extends StatelessWidget {

@@ -3,8 +3,8 @@ import 'dart:ui' show lerpDouble;
 
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_colors.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_colors.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// Full-screen animated splash: the "Gota" sequence.
 ///

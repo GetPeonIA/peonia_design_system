@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// Circular avatar showing a network image or fallback initials.
 ///

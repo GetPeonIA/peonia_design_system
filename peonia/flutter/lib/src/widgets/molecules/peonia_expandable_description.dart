@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_motion.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_motion.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// A molecule that renders a block of text truncated to [maxLines] with an
 /// expand / collapse toggle button shown only when the text actually overflows.

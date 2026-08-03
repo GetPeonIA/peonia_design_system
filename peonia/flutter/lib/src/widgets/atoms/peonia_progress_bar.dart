@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_radius.dart';
+import '../../tokens/peonia_radius.dart';
 import 'peonia_badge.dart';
 
 /// Linear progress bar with a semantic tone.

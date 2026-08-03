@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_radius.dart';
-import '../../generated/tokens/peonia_spacing.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_radius.dart';
+import '../../tokens/peonia_spacing.dart';
+import '../../tokens/peonia_typography.dart';
 import '../atoms/peonia_circle_avatar.dart';
 
 /// Extracts up to two initials from a [name] string.

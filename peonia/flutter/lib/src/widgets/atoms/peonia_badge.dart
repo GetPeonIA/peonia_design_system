@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_colors.dart';
-import '../../generated/tokens/peonia_radius.dart';
-import '../../generated/tokens/peonia_spacing.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_colors.dart';
+import '../../tokens/peonia_radius.dart';
+import '../../tokens/peonia_spacing.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// Semantic tone shared by Peonia status widgets ([PeoniaBadge],
 /// `PeoniaProgressBar`, `PeoniaListTile`).

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// A text widget that paints its characters with a [Gradient].
 ///

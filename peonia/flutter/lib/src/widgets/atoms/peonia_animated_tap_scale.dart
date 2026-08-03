@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_motion.dart';
+import '../../tokens/peonia_motion.dart';
 
 /// A lightweight tap-feedback wrapper that scales its [child] down on press.
 ///

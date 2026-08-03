@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_spacing.dart';
-import '../../generated/tokens/peonia_typography.dart';
+import '../../tokens/peonia_spacing.dart';
+import '../../tokens/peonia_typography.dart';
 
 /// Horizontal info row: icon + label on the left, value (+ trailing) on the
 /// right. Mirrors the `_InfoRow` pattern in the riego watering card.

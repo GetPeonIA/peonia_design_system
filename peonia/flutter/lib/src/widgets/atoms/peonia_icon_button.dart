@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_colors.dart';
-import '../../generated/tokens/peonia_radius.dart';
-import '../../generated/tokens/peonia_spacing.dart';
+import '../../tokens/peonia_colors.dart';
+import '../../tokens/peonia_radius.dart';
+import '../../tokens/peonia_spacing.dart';
 
 /// Visual style of a [PeoniaIconButton].
 enum PeoniaIconButtonStyle { filled, outlined, ghost }

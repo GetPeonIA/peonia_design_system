@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_radius.dart';
-import '../../generated/tokens/peonia_spacing.dart';
+import '../../tokens/peonia_radius.dart';
+import '../../tokens/peonia_spacing.dart';
 
 /// General-purpose surface card for the Peonia design system.
 ///

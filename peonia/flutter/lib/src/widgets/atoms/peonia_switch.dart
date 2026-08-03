@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../generated/tokens/peonia_colors.dart';
+import '../../tokens/peonia_colors.dart';
 
 /// A thin wrapper over [Switch] styled to the Peonia design system.
 ///
