@@ -1,0 +1,36 @@
+{
+  "$description": "Peonia spacing scale. 1:1 mapping of the riego app's AppSpacing scale, plus semantic values (pagePadding absorbs defaultPadding from const.dart).",
+  "spacing": {
+    "spacing1":  { "$value": "4px",   "$type": "dimension" },
+    "spacing2":  { "$value": "8px",   "$type": "dimension" },
+    "spacing3":  { "$value": "12px",  "$type": "dimension" },
+    "spacing4":  { "$value": "16px",  "$type": "dimension" },
+    "spacing5":  { "$value": "20px",  "$type": "dimension" },
+    "spacing6":  { "$value": "24px",  "$type": "dimension" },
+    "spacing7":  { "$value": "28px",  "$type": "dimension" },
+    "spacing8":  { "$value": "32px",  "$type": "dimension" },
+    "spacing9":  { "$value": "36px",  "$type": "dimension" },
+    "spacing10": { "$value": "40px",  "$type": "dimension" },
+    "spacing11": { "$value": "44px",  "$type": "dimension" },
+    "spacing12": { "$value": "48px",  "$type": "dimension" },
+    "spacing13": { "$value": "52px",  "$type": "dimension" },
+    "spacing14": { "$value": "56px",  "$type": "dimension" },
+    "spacing15": { "$value": "60px",  "$type": "dimension" },
+    "spacing16": { "$value": "64px",  "$type": "dimension" },
+    "spacing17": { "$value": "80px",  "$type": "dimension" },
+    "spacing18": { "$value": "96px",  "$type": "dimension" },
+    "spacing19": { "$value": "128px", "$type": "dimension" },
+    "spacing20": { "$value": "160px", "$type": "dimension" },
+
+    "xxs": { "$value": "{spacing.spacing1}",  "$type": "dimension", "$description": "Semantic alias — 4" },
+    "xs":  { "$value": "{spacing.spacing2}",  "$type": "dimension", "$description": "Semantic alias — 8" },
+    "sm":  { "$value": "{spacing.spacing3}",  "$type": "dimension", "$description": "Semantic alias — 12" },
+    "md":  { "$value": "{spacing.spacing4}",  "$type": "dimension", "$description": "Semantic alias — 16" },
+    "lg":  { "$value": "{spacing.spacing6}",  "$type": "dimension", "$description": "Semantic alias — 24" },
+    "xl":  { "$value": "{spacing.spacing8}",  "$type": "dimension", "$description": "Semantic alias — 32" },
+    "xxl": { "$value": "{spacing.spacing12}", "$type": "dimension", "$description": "Semantic alias — 48" },
+
+    "pagePadding": { "$value": "16px", "$type": "dimension", "$description": "Default horizontal page padding (absorbs defaultPadding)" },
+    "touchTarget": { "$value": "48px", "$type": "dimension", "$description": "Minimum interactive touch target size" }
+  }
+}

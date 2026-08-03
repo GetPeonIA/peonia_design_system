@@ -1,0 +1,10 @@
+{
+  "$description": "Peonia corner radius tokens. Values taken from the riego app: tooltips use 5, buttons use 10 and defaultBorderRadius (cards) is 12.",
+  "radius": {
+    "sm":    { "$value": "5px",   "$type": "dimension", "$description": "Tooltips, tiny surfaces" },
+    "md":    { "$value": "10px",  "$type": "dimension", "$description": "Buttons, inputs" },
+    "lg":    { "$value": "12px",  "$type": "dimension", "$description": "Cards (former defaultBorderRadius)" },
+    "sheet": { "$value": "28px",  "$type": "dimension", "$description": "Modal bottom sheets (top corners)" },
+    "pill":  { "$value": "999px", "$type": "dimension", "$description": "Fully rounded (chips, badges, pills)" }
+  }
+}

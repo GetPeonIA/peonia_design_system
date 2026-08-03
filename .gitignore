@@ -1,0 +1,21 @@
+# Dart/Flutter
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+**/pubspec.lock
+**/*.iml
+
+# Allow root-level build/ (Style Dictionary build workspace — not a Dart/Flutter build dir)
+!/build/
+
+# TypeScript/Node
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+*.tsbuildinfo
+
+# OS
+.DS_Store

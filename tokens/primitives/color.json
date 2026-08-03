@@ -1,0 +1,73 @@
+{
+  "$description": "Peonia primitive color palette + semantic surfaces. 1:1 mapping of the riego app's AppColors scales plus the semantic surface colors that were previously scattered in app_theme.dart.",
+  "color": {
+    "green50":  { "$value": "#E8F6EC", "$type": "color", "$description": "Primary — Green (plant / nature)" },
+    "green100": { "$value": "#D1EEDB", "$type": "color" },
+    "green200": { "$value": "#BAE5C5", "$type": "color" },
+    "green300": { "$value": "#A3DCAF", "$type": "color" },
+    "green400": { "$value": "#8BD499", "$type": "color" },
+    "green500": { "$value": "#1AA33E", "$type": "color" },
+    "green600": { "$value": "#158232", "$type": "color" },
+    "green700": { "$value": "#106225", "$type": "color" },
+    "green800": { "$value": "#0A4119", "$type": "color" },
+    "green900": { "$value": "#05210C", "$type": "color" },
+
+    "blue50":  { "$value": "#E6F0FA", "$type": "color", "$description": "Secondary — Blue (water)" },
+    "blue100": { "$value": "#CCE1F5", "$type": "color" },
+    "blue200": { "$value": "#B3D2F1", "$type": "color" },
+    "blue300": { "$value": "#99C3EC", "$type": "color" },
+    "blue400": { "$value": "#66A3E0", "$type": "color" },
+    "blue500": { "$value": "#0068CF", "$type": "color" },
+    "blue600": { "$value": "#004991", "$type": "color" },
+    "blue700": { "$value": "#0053A6", "$type": "color" },
+    "blue800": { "$value": "#00437E", "$type": "color" },
+    "blue900": { "$value": "#002A53", "$type": "color" },
+
+    "orange50":  { "$value": "#FFF5EC", "$type": "color", "$description": "Accent — Orange (sun / heat)" },
+    "orange100": { "$value": "#FFEAD9", "$type": "color" },
+    "orange200": { "$value": "#FFD8A9", "$type": "color" },
+    "orange300": { "$value": "#FFC578", "$type": "color" },
+    "orange400": { "$value": "#FFA84C", "$type": "color" },
+    "orange500": { "$value": "#FF9600", "$type": "color" },
+    "orange600": { "$value": "#CC7838", "$type": "color" },
+    "orange700": { "$value": "#995A28", "$type": "color" },
+    "orange800": { "$value": "#663D18", "$type": "color" },
+    "orange900": { "$value": "#331F08", "$type": "color" },
+
+    "peony300": { "$value": "#F48FB1", "$type": "color", "$description": "Brand — Peony (rose, el color de la flor / logotipo)" },
+    "peony500": { "$value": "#EC407A", "$type": "color" },
+    "peony700": { "$value": "#C2185B", "$type": "color" },
+
+    "neutral50":  { "$value": "#F4F5F5", "$type": "color", "$description": "Neutral" },
+    "neutral100": { "$value": "#E8EAEB", "$type": "color" },
+    "neutral200": { "$value": "#CDCFD1", "$type": "color" },
+    "neutral300": { "$value": "#B2B6BA", "$type": "color" },
+    "neutral400": { "$value": "#788087", "$type": "color" },
+    "neutral500": { "$value": "#525960", "$type": "color" },
+    "neutral600": { "$value": "#353A3F", "$type": "color" },
+    "neutral700": { "$value": "#23282C", "$type": "color" },
+    "neutral800": { "$value": "#1F2B37", "$type": "color" },
+    "neutral900": { "$value": "#131C25", "$type": "color" },
+
+    "yellow50":  { "$value": "#FFF8E2", "$type": "color", "$description": "Warning — Yellow" },
+    "yellow100": { "$value": "#FFF3CD", "$type": "color" },
+    "yellow500": { "$value": "#FFC107", "$type": "color" },
+    "yellow600": { "$value": "#CC9A06", "$type": "color" },
+
+    "red50":  { "$value": "#FFEBEE", "$type": "color", "$description": "Error — Red" },
+    "red100": { "$value": "#FFCDD2", "$type": "color" },
+    "red500": { "$value": "#F44336", "$type": "color" },
+    "red600": { "$value": "#E53935", "$type": "color" },
+
+    "white":  { "$value": "#FFFFFF", "$type": "color", "$description": "Generic" },
+    "black":  { "$value": "#000000", "$type": "color" },
+    "border": { "$value": "#DFE8F0", "$type": "color" },
+
+    "primaryLight":  { "$value": "{color.green500}", "$type": "color", "$description": "Semantic surfaces (from app_theme.dart)" },
+    "primaryDark":   { "$value": "{color.green400}", "$type": "color" },
+    "cardLight":     { "$value": "#FAFAFA", "$type": "color" },
+    "cardDark":      { "$value": "#13131B", "$type": "color" },
+    "scaffoldLight": { "$value": "#EFF1F3", "$type": "color" },
+    "scaffoldDark":  { "$value": "#00000A", "$type": "color" }
+  }
+}

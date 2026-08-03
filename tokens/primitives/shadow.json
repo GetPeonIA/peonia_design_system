@@ -1,0 +1,21 @@
+{
+  "$description": "Peonia elevation/shadow tokens.",
+  "shadow": {
+    "card": {
+      "$type": "shadow",
+      "$description": "Card elevation. Based on the app bar shadow (black at 25% alpha).",
+      "$value": {
+        "color": "#40000000",
+        "offsetX": "0px",
+        "offsetY": "2px",
+        "blur": "8px",
+        "spread": "0px"
+      }
+    },
+    "none": {
+      "$type": "shadow",
+      "$description": "No shadow.",
+      "$value": []
+    }
+  }
+}

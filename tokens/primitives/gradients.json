@@ -1,0 +1,70 @@
+{
+  "$description": "Peonia gradient tokens. Static const gradients use the custom 'gradient' $type; theme-aware gradients (functions of Brightness) use the custom 'themedGradient' $type. Colors may reference color tokens ({color.xxx}).",
+  "gradient": {
+    "water": {
+      "$type": "gradient",
+      "$description": "Soft blue gradient, used for water / irrigation-related surfaces.",
+      "$value": {
+        "begin": "topCenter",
+        "end": "bottomCenter",
+        "colors": ["{color.blue50}", "{color.blue100}"]
+      }
+    },
+    "plant": {
+      "$type": "gradient",
+      "$description": "Soft green gradient, used for plant / nature-related surfaces.",
+      "$value": {
+        "begin": "topCenter",
+        "end": "bottomCenter",
+        "colors": ["{color.green50}", "{color.green100}"]
+      }
+    },
+    "peony": {
+      "$type": "gradient",
+      "$description": "Peony (brand rose) gradient, used for accent / logo surfaces.",
+      "$value": {
+        "begin": "topCenter",
+        "end": "bottomCenter",
+        "colors": ["{color.peony300}", "{color.peony500}"]
+      }
+    },
+    "overlay": {
+      "$type": "gradient",
+      "$description": "Bottom-protection overlay: transparent → 70% black. Designed for image overlays where a bottom legend needs legibility.",
+      "$value": {
+        "begin": "topCenter",
+        "end": "bottomCenter",
+        "colors": ["#00000000", "#B3000000"]
+      }
+    },
+    "overlayTop": {
+      "$type": "gradient",
+      "$description": "Top-protection overlay: 50% black → transparent. Designed for top-bar / status-bar protection on full-bleed images.",
+      "$value": {
+        "begin": "topCenter",
+        "end": "bottomCenter",
+        "colors": ["#80000000", "#00000000"]
+      }
+    },
+    "scaffold": {
+      "$type": "themedGradient",
+      "$description": "Background gradient that matches the scaffold surface for the given brightness.",
+      "$value": {
+        "begin": "topCenter",
+        "end": "bottomCenter",
+        "light": ["{color.scaffoldLight}", "{color.neutral100}"],
+        "dark": ["{color.scaffoldDark}", "{color.neutral900}"]
+      }
+    },
+    "accent": {
+      "$type": "themedGradient",
+      "$description": "Brand-green accent gradient, diagonal, for CTAs and highlighted cards.",
+      "$value": {
+        "begin": "topLeft",
+        "end": "bottomRight",
+        "light": ["{color.green500}", "{color.green700}"],
+        "dark": ["{color.green400}", "{color.green600}"]
+      }
+    }
+  }
+}

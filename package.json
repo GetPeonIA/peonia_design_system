@@ -1,0 +1,19 @@
+{
+  "name": "peonia-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PeonIA design system monorepo — Flutter tokens",
+  "workspaces": [
+    "build"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=build",
+    "build:peonia": "npm run build:peonia --workspace=build"
+  },
+  "devDependencies": {
+    "semantic-release": "^24.0.0",
+    "@semantic-release/changelog": "^6.0.0",
+    "@semantic-release/exec": "^6.0.3",
+    "@semantic-release/git": "^10.0.0"
+  }
+}

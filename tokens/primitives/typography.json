@@ -1,0 +1,50 @@
+{
+  "$description": "Peonia typography tokens — canonical named text styles. A fixed set of roles with locked sizes/weights, so widgets reference a role (PeoniaTypography.body) instead of passing an arbitrary size into a factory. Backed by Quicksand via GoogleFonts, matching the riego app's GoogleFonts.quicksandTextTheme. Sizes derive from the default Material 3 TextTheme roles. The custom 'textStyle' $type is emitted as a GoogleFonts.quicksand TextStyle getter by the Dart formatter.",
+  "textStyle": {
+    "displayL": {
+      "$type": "textStyle",
+      "$description": "Hero numbers / marketing display. Material displayLarge (57).",
+      "$value": { "fontSize": 57, "fontWeight": 400 }
+    },
+    "displayM": {
+      "$type": "textStyle",
+      "$description": "Secondary display. Material displayMedium (45).",
+      "$value": { "fontSize": 45, "fontWeight": 400 }
+    },
+    "headline": {
+      "$type": "textStyle",
+      "$description": "Screen headline. Material headlineSmall (24).",
+      "$value": { "fontSize": 24, "fontWeight": 600 }
+    },
+    "title": {
+      "$type": "textStyle",
+      "$description": "App bar / card title — the current appBarTitle style (18 / w600).",
+      "$value": { "fontSize": 18, "fontWeight": 600 }
+    },
+    "titleSmall": {
+      "$type": "textStyle",
+      "$description": "Sub-title, emphasized list text. Material titleSmall (14) at w600.",
+      "$value": { "fontSize": 14, "fontWeight": 600 }
+    },
+    "body": {
+      "$type": "textStyle",
+      "$description": "Primary body text. Material bodyLarge (16).",
+      "$value": { "fontSize": 16, "fontWeight": 400 }
+    },
+    "bodySmall": {
+      "$type": "textStyle",
+      "$description": "Secondary body, list items. Material bodyMedium (14).",
+      "$value": { "fontSize": 14, "fontWeight": 400 }
+    },
+    "label": {
+      "$type": "textStyle",
+      "$description": "Chips, badges, form labels. Material labelMedium (12) at w500.",
+      "$value": { "fontSize": 12, "fontWeight": 500 }
+    },
+    "caption": {
+      "$type": "textStyle",
+      "$description": "Captions, timestamps, helper text. Material labelSmall (11).",
+      "$value": { "fontSize": 11, "fontWeight": 400 }
+    }
+  }
+}
