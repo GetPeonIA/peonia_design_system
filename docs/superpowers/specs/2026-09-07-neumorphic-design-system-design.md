@@ -97,7 +97,7 @@ Un componente sin análogo claro en los dos prototipos aprobados no tiene refere
 2. **Nuevo adaptador** `PeoniaNeumorphicTheme` (`lib/core/theme/`, espejo de `peonia_theme_adapter.dart`) construyendo `ThemeData` desde los tokens del paquete `system_design_peonia_neumorphic`.
 3. **Nueva implementación** `PeoniaNeumorphicDesignSystem implements AppDesignSystem` (`lib/core/design_system/`), delegando a `PeoniaNeumorphicTheme` y a los 34 widgets neumórficos.
 4. **`pubspec.yaml`**: añadir `system_design_peonia_neumorphic` como segunda path dependency (`path: ../peonia_design_system/peonia-neumorphic/flutter`), sin quitar la existente.
-5. **La línea**: en `lib/core/services/injection.dart:74`, cambiar `PeoniaDesignSystem()` ↔ `PeoniaNeumorphicDesignSystem()`. Comentario inline explícito, como en Wedded.
+5. **La línea**: en `lib/core/services/injection.dart:74`, `PeoniaNeumorphicDesignSystem()` queda registrado como **default activo** (rol de `VRBDesignSystem` en Wedded), `PeoniaDesignSystem()` es el fallback/rollback (rol de `WeddedDesignSystem`). Cambiar de uno a otro en el futuro es esa única línea. Comentario inline explícito, como en Wedded.
 6. Si existe un fallback hardcodeado equivalente al `design_system_provider.dart` de Wedded en PeonIA, sincronizarlo con la misma línea (verificar en implementación si PeonIA tiene ese fallback o no).
 
 ## Fuera de alcance
