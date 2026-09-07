@@ -91,6 +91,20 @@ El swap es global (una línea = toda la app), así que los 34 componentes del ba
 
 Un componente sin análogo claro en los dos prototipos aprobados no tiene referencia pixel-level — aplicar el mismo criterio (neumórfico base + minimalismo) por analogía y flaggear para revisión visual en el Widgetbook, no inventar un tratamiento nuevo no pedido.
 
+## Adenda — hallazgo crítico de alcance (post-aprobación)
+
+Verificación de código (no asumida): `lib/core/design/design.dart` hace `export 'package:system_design_peonia/system_design_peonia.dart';` y lo importan **50 ficheros** de `peonia_flutter/lib`. Un `export` de Dart se resuelve en compilación, no en runtime — así que cualquier pantalla que construya `PeoniaStatTile(...)`, `PeoniaChip(...)`, etc. directamente queda **hardwired** al paquete actual, sin importar qué implementación de `AppDesignSystem` esté registrada en el DI.
+
+`AppDesignSystem` hoy solo expone **7** métodos factory (`card`, `button`, `iconButton`, `badge`, `loader`, `bottomNav`, `showToast`/`showConfirmDialog`) de los 34/35 widgets del catálogo. El resto —incluido `PeoniaStatTile`, donde vive el tratamiento LCD aprobado— no pasa por esa abstracción.
+
+**Decisión de Jorge: migración completa.** Para que "una línea cambia todo" sea cierto de verdad:
+1. `AppDesignSystem` se amplía a un método factory por cada uno de los 34/35 widgets (mismo patrón que los 7 existentes).
+2. `PeoniaDesignSystem` implementa los 27 métodos nuevos delegando a los widgets `Peonia*` actuales (sin cambio visual, solo expone lo que ya existía).
+3. `PeoniaNeumorphicDesignSystem` implementa los 34 delegando a los widgets nuevos del paquete neumórfico.
+4. Los ~50 ficheros que hoy construyen `Peonia*` directamente se migran a `context.ds.*`. `design.dart` deja de reexportar `system_design_peonia` en bruto (o se restringe a lo que de verdad necesite seguir siendo estático — tokens/tipos, no construcción de widgets).
+
+Esto es exactamente el trabajo que Wedded ya completó (PRs #380-#387, migración documentada, no trivial) — no es una idea nueva, es aplicar el mismo patrón probado.
+
 ## Integración en `peonia_flutter`
 
 1. **Arreglar `lib/app.dart:25-27`**: sustituir la llamada directa a `PeoniaTheme.light()/.dark()` por `sl<AppDesignSystem>().theme` / `.darkTheme`, igual que Wedded. Esto es un fix necesario incluso si nunca se activara el sistema neumórfico — hoy la abstracción `AppDesignSystem` no gobierna el tema real de la app.
