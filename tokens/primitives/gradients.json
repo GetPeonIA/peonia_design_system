@@ -1,6 +1,6 @@
 {
-  "$description": "Peonia gradient tokens. Static const gradients use the custom 'gradient' $type; theme-aware gradients (functions of Brightness) use the custom 'themedGradient' $type. Colors may reference color tokens ({color.xxx}).",
   "gradient": {
+    "$description": "Peonia gradient tokens. Static const gradients use the custom 'gradient' $type; theme-aware gradients (functions of Brightness) use the custom 'themedGradient' $type. Colors may reference color tokens (for example, color.blue50).",
     "water": {
       "$type": "gradient",
       "$description": "Soft blue gradient, used for water / irrigation-related surfaces.",

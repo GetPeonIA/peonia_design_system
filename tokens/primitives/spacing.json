@@ -1,6 +1,6 @@
 {
-  "$description": "Peonia spacing scale. 1:1 mapping of the riego app's AppSpacing scale, plus semantic values (pagePadding absorbs defaultPadding from const.dart).",
   "spacing": {
+    "$description": "Peonia spacing scale. 1:1 mapping of the riego app's AppSpacing scale, plus semantic values (pagePadding absorbs defaultPadding from const.dart).",
     "spacing1":  { "$value": "4px",   "$type": "dimension" },
     "spacing2":  { "$value": "8px",   "$type": "dimension" },
     "spacing3":  { "$value": "12px",  "$type": "dimension" },

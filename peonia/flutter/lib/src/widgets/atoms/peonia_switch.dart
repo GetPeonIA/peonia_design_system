@@ -28,7 +28,7 @@ class PeoniaSwitch extends StatelessWidget {
     return Switch(
       value: value,
       onChanged: onChanged,
-      activeColor: activeColor,
+      activeThumbColor: activeColor,
       activeTrackColor: activeColor.withValues(alpha: 0.3),
     );
   }

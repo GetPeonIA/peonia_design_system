@@ -99,9 +99,9 @@ void main() {
     testWidgets('fires onPressed', (tester) async {
       var pressed = false;
       await tester.pumpWidget(_wrap(
-        PeoniaIconButton(icon: Icons.add, onPressed: () => pressed = true),
+        PeoniaIconButton(icon: Icons.add, tooltip: 'Añadir foto', onPressed: () => pressed = true),
       ));
-      await tester.tap(find.byIcon(Icons.add));
+      await tester.tap(find.byTooltip('Añadir foto'));
       expect(pressed, isTrue);
     });
 

@@ -33,7 +33,7 @@ npm run build            # same as build:peonia
 npm run build:peonia
 ```
 
-Regenerates `peonia/flutter/lib/src/generated/tokens/*.dart` from `tokens/`.
+Regenerates `peonia/flutter/lib/src/tokens/*.dart` from `tokens/`.
 
 ### Flutter (per system)
 ```bash

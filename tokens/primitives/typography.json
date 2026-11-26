@@ -1,6 +1,6 @@
 {
-  "$description": "Peonia typography tokens — canonical named text styles. A fixed set of roles with locked sizes/weights, so widgets reference a role (PeoniaTypography.body) instead of passing an arbitrary size into a factory. Backed by Quicksand via GoogleFonts, matching the riego app's GoogleFonts.quicksandTextTheme. Sizes derive from the default Material 3 TextTheme roles. The custom 'textStyle' $type is emitted as a GoogleFonts.quicksand TextStyle getter by the Dart formatter.",
   "textStyle": {
+    "$description": "Peonia typography tokens — canonical named text styles. A fixed set of roles with locked sizes/weights, so widgets reference a role (PeoniaTypography.body) instead of passing an arbitrary size into a factory. Backed by Quicksand via GoogleFonts, matching the riego app's GoogleFonts.quicksandTextTheme. Sizes derive from the default Material 3 TextTheme roles. The custom 'textStyle' $type is emitted as a GoogleFonts.quicksand TextStyle getter by the Dart formatter.",
     "displayL": {
       "$type": "textStyle",
       "$description": "Hero numbers / marketing display. Material displayLarge (57).",

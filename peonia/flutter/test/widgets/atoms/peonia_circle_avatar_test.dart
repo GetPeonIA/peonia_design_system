@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import '../../../lib/src/widgets/atoms/peonia_circle_avatar.dart';
+import 'package:system_design_peonia/src/widgets/atoms/peonia_circle_avatar.dart';
 
 Widget _wrap(Widget child) => MaterialApp(home: Scaffold(body: child));
 

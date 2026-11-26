@@ -13,6 +13,7 @@ class PeoniaIconButton extends StatelessWidget {
     super.key,
     required this.icon,
     required this.onPressed,
+    this.tooltip,
     this.style = PeoniaIconButtonStyle.ghost,
     this.size = PeoniaSpacing.touchTarget,
   });
@@ -22,6 +23,9 @@ class PeoniaIconButton extends StatelessWidget {
 
   /// Tap handler. `null` disables the button.
   final VoidCallback? onPressed;
+
+  /// Localized action label for screen readers and long presses.
+  final String? tooltip;
 
   /// Visual style.
   final PeoniaIconButtonStyle style;
@@ -33,8 +37,9 @@ class PeoniaIconButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final ColorScheme scheme = Theme.of(context).colorScheme;
     final bool isDark = Theme.of(context).brightness == Brightness.dark;
-    final Color primary =
-        isDark ? PeoniaColors.primaryDark : PeoniaColors.primaryLight;
+    final Color primary = isDark
+        ? PeoniaColors.primaryDark
+        : PeoniaColors.primaryLight;
 
     final Color foreground;
     final Color background;
@@ -55,6 +60,7 @@ class PeoniaIconButton extends StatelessWidget {
     }
 
     return IconButton(
+      tooltip: tooltip,
       onPressed: onPressed,
       icon: Icon(icon),
       iconSize: size * 0.5,

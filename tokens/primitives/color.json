@@ -1,6 +1,6 @@
 {
-  "$description": "Peonia primitive color palette + semantic surfaces. 1:1 mapping of the riego app's AppColors scales plus the semantic surface colors that were previously scattered in app_theme.dart.",
   "color": {
+    "$description": "Peonia primitive color palette + semantic surfaces. 1:1 mapping of the riego app's AppColors scales plus the semantic surface colors that were previously scattered in app_theme.dart.",
     "green50":  { "$value": "#E8F6EC", "$type": "color", "$description": "Primary — Green (plant / nature)" },
     "green100": { "$value": "#D1EEDB", "$type": "color" },
     "green200": { "$value": "#BAE5C5", "$type": "color" },

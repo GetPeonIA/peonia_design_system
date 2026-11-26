@@ -282,7 +282,7 @@ export function dartFormatter({ dictionary, options }) {
 
   for (const token of tokens) {
     // The token name is the last path segment (dot-separated)
-    const name = token.name;
+    const name = token.path.at(-1);
     const type = token.$type ?? token.type;
     const value = token.$value ?? token.value;
     const originalValue = token.original?.$value ?? token.original?.value;
@@ -315,7 +315,7 @@ export function dartFormatter({ dictionary, options }) {
         }
       }
     } catch (err) {
-      lines.push(`  // ERROR: ${err.message}`);
+      throw new Error(`Invalid token ${token.path.join('.')}: ${err.message}`, { cause: err });
     }
   }
 

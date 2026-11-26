@@ -50,8 +50,8 @@ class PeoniaModalBottomSheet extends StatelessWidget {
         ),
         builder: (_) => PeoniaModalBottomSheet(
           title: title,
-          child: child,
           actions: actions,
+          child: child,
         ),
       );
 

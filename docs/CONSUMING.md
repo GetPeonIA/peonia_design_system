@@ -36,7 +36,7 @@ system_design_peonia:
 `PeoniaSpacing`, `PeoniaRadius`, `PeoniaShadows`, `PeoniaMotion`,
 `PeoniaTypography`, `PeoniaGradients`). They are compiled from
 `tokens/primitives/*.json` (DTCG W3C format, the source of truth) by the
-Style Dictionary pipeline — never edit `lib/src/generated/tokens/` by hand;
+Style Dictionary pipeline — never edit `lib/src/tokens/` by hand;
 run `npm run build` at the repo root instead.
 
 ## Widgetbook

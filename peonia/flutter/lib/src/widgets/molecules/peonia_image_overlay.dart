@@ -52,7 +52,7 @@ class PeoniaImageOverlay extends StatelessWidget {
           decoration: BoxDecoration(gradient: gradient ?? _defaultGradient),
           child: const SizedBox.expand(),
         ),
-        if (child != null) child!,
+        ?child,
       ],
     );
 

@@ -14,6 +14,7 @@ class PeoniaHealthRing extends StatelessWidget {
     this.strokeWidth = 8.0,
     this.tone = PeoniaBadgeTone.success,
     this.child,
+    this.semanticLabel,
   });
 
   /// Progress from 0.0 to 1.0. Values outside this range are clamped.
@@ -28,13 +29,17 @@ class PeoniaHealthRing extends StatelessWidget {
   /// Semantic tone that drives the arc color.
   final PeoniaBadgeTone tone;
 
+  /// A localized name for the score. Replaces the visual center content
+  /// in the accessibility tree when supplied.
+  final String? semanticLabel;
+
   /// Optional widget rendered at the center of the ring.
   final Widget? child;
 
   @override
   Widget build(BuildContext context) {
     final Brightness brightness = Theme.of(context).brightness;
-    return SizedBox(
+    final ring = SizedBox(
       width: size,
       height: size,
       child: Stack(
@@ -45,14 +50,22 @@ class PeoniaHealthRing extends StatelessWidget {
             painter: _PeoniaHealthRingPainter(
               value: value,
               foregroundColor: tone.foreground(brightness),
-              backgroundColor:
-                  Theme.of(context).colorScheme.surfaceContainerHighest,
+              backgroundColor: Theme.of(
+                context,
+              ).colorScheme.surfaceContainerHighest,
               strokeWidth: strokeWidth,
             ),
           ),
-          if (child != null) child!,
+          ?child,
         ],
       ),
+    );
+    if (semanticLabel == null && child != null) return ring;
+    return Semantics(
+      label: semanticLabel,
+      value: '${(value.clamp(0.0, 1.0) * 100).round()}%',
+      excludeSemantics: true,
+      child: ring,
     );
   }
 }

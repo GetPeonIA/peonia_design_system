@@ -1,6 +1,6 @@
 {
-  "$description": "Peonia motion tokens. Curves are Flutter-specific (Curves.* — not expressible in DTCG) and use the custom 'curve' $type, emitted as-is by the Dart formatter.",
   "motion": {
+    "$description": "Peonia motion tokens. Curves are Flutter-specific (Curves.* — not expressible in DTCG) and use the custom 'curve' $type, emitted as-is by the Dart formatter.",
     "fast": { "$value": "150ms", "$type": "duration" },
     "base": { "$value": "250ms", "$type": "duration" },
     "slow": { "$value": "400ms", "$type": "duration" },

@@ -2,7 +2,7 @@
  * Style Dictionary v4 configuration for Peonia design tokens.
  *
  * Generates:
- *   - peonia/flutter/lib/src/generated/tokens/*.dart  (Dart/Flutter)
+ *   - peonia/flutter/lib/src/tokens/*.dart  (Dart/Flutter)
  *
  * Peonia ships a single Flutter platform (no TS/CSS, no light/dark brand
  * split), so a single build pass over the primitives is enough. The --brand
@@ -79,7 +79,7 @@ const sd = new StyleDictionary({
   log: { verbosity: 'default', warnings: 'warn' },
   platforms: {
     flutter: {
-      buildPath: '../peonia/flutter/lib/src/generated/tokens/',
+      buildPath: '../peonia/flutter/lib/src/tokens/',
       files: flutterFiles,
     },
   },

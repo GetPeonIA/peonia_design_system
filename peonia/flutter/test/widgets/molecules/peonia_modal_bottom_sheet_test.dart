@@ -72,11 +72,11 @@ void main() {
       await tester.pumpWidget(
         _wrap(
           PeoniaModalBottomSheet(
-            child: const Text('Body'),
             actions: [
               ElevatedButton(onPressed: () {}, child: const Text('Action 1')),
               ElevatedButton(onPressed: () {}, child: const Text('Action 2')),
             ],
+            child: const Text('Body'),
           ),
         ),
       );

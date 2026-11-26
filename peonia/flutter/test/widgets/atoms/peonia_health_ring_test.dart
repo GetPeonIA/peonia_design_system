@@ -8,11 +8,7 @@ void main() {
     testWidgets('renders with value 0.5', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(
-            body: Center(
-              child: PeoniaHealthRing(value: 0.5),
-            ),
-          ),
+          home: Scaffold(body: Center(child: PeoniaHealthRing(value: 0.5))),
         ),
       );
 
@@ -27,15 +23,30 @@ void main() {
       );
     });
 
+    testWidgets(
+      'exposes the localized name and bounded score to screen readers',
+      (tester) async {
+        await tester.pumpWidget(
+          const MaterialApp(
+            home: PeoniaHealthRing(
+              value: 1.2,
+              semanticLabel: 'Salud',
+              child: Text('100 / 100'),
+            ),
+          ),
+        );
+
+        final node = tester.getSemantics(find.bySemanticsLabel('Salud'));
+        expect(node.value, '100%');
+      },
+    );
+
     testWidgets('renders child in center', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
             body: Center(
-              child: PeoniaHealthRing(
-                value: 0.75,
-                child: Text('42%'),
-              ),
+              child: PeoniaHealthRing(value: 0.75, child: Text('42%')),
             ),
           ),
         ),
@@ -44,14 +55,12 @@ void main() {
       expect(find.text('42%'), findsOneWidget);
     });
 
-    testWidgets('value > 1.0 does not crash (clamped)', (WidgetTester tester) async {
+    testWidgets('value > 1.0 does not crash (clamped)', (
+      WidgetTester tester,
+    ) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(
-            body: Center(
-              child: PeoniaHealthRing(value: 2.5),
-            ),
-          ),
+          home: Scaffold(body: Center(child: PeoniaHealthRing(value: 2.5))),
         ),
       );
 
@@ -59,14 +68,12 @@ void main() {
       expect(find.byType(PeoniaHealthRing), findsOneWidget);
     });
 
-    testWidgets('value < 0.0 does not crash (clamped)', (WidgetTester tester) async {
+    testWidgets('value < 0.0 does not crash (clamped)', (
+      WidgetTester tester,
+    ) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(
-            body: Center(
-              child: PeoniaHealthRing(value: -0.5),
-            ),
-          ),
+          home: Scaffold(body: Center(child: PeoniaHealthRing(value: -0.5))),
         ),
       );
 
@@ -87,7 +94,9 @@ void main() {
         ),
       );
 
-      final ring = tester.widget<PeoniaHealthRing>(find.byType(PeoniaHealthRing));
+      final ring = tester.widget<PeoniaHealthRing>(
+        find.byType(PeoniaHealthRing),
+      );
       expect(ring.tone, PeoniaBadgeTone.success);
     });
 
@@ -96,27 +105,22 @@ void main() {
         const MaterialApp(
           home: Scaffold(
             body: Center(
-              child: PeoniaHealthRing(
-                value: 0.2,
-                tone: PeoniaBadgeTone.error,
-              ),
+              child: PeoniaHealthRing(value: 0.2, tone: PeoniaBadgeTone.error),
             ),
           ),
         ),
       );
 
-      final ring = tester.widget<PeoniaHealthRing>(find.byType(PeoniaHealthRing));
+      final ring = tester.widget<PeoniaHealthRing>(
+        find.byType(PeoniaHealthRing),
+      );
       expect(ring.tone, PeoniaBadgeTone.error);
     });
 
     testWidgets('default size is 80', (WidgetTester tester) async {
       await tester.pumpWidget(
         const MaterialApp(
-          home: Scaffold(
-            body: Center(
-              child: PeoniaHealthRing(value: 0.5),
-            ),
-          ),
+          home: Scaffold(body: Center(child: PeoniaHealthRing(value: 0.5))),
         ),
       );
 
@@ -129,9 +133,7 @@ void main() {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: Center(
-              child: PeoniaHealthRing(value: 0.5, size: 120),
-            ),
+            body: Center(child: PeoniaHealthRing(value: 0.5, size: 120)),
           ),
         ),
       );
@@ -141,16 +143,15 @@ void main() {
       expect(box.height, 120.0);
     });
 
-    testWidgets('renders in dark mode without error', (WidgetTester tester) async {
+    testWidgets('renders in dark mode without error', (
+      WidgetTester tester,
+    ) async {
       await tester.pumpWidget(
         MaterialApp(
           theme: ThemeData.dark(),
           home: const Scaffold(
             body: Center(
-              child: PeoniaHealthRing(
-                value: 0.6,
-                tone: PeoniaBadgeTone.info,
-              ),
+              child: PeoniaHealthRing(value: 0.6, tone: PeoniaBadgeTone.info),
             ),
           ),
         ),
